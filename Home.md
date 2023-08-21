@@ -1,5 +1,5 @@
-# Demanda de desenvolvimento de software:  poluição do ar/ sonora
-# 1. O problema ou oportunidade percebida: Poluição afeta qualidade de vida e bem-estar da população.
+# Demanda de desenvolvimento de software:### # Demanda de desenvolvimento de software:  poluição do ar/ sonora
+## 1. O problema ou oportunidade percebida: Poluição afeta qualidade de vida e bem-estar da população.
 
 
 “A poluição sonora é um conjunto de sons procedentes de uma ou mais fontes sonoras, que se manifestam ao mesmo tempo em um ambiente, seja por transmissão aérea ou por vibrações dos elementos. Esse tipo de poluição é considerado a terceira maior causa de poluição no mundo moderno. Trata-se de uma revisão de literatura de cunho descritivo, usando base de dados online SciELO (ScientificElectronic Library Online), LILACS (Literatura Latino-americana e do Caribe em Ciências da Saúde) e PubMed. Utilizaram-se como descritores: ruídos, saúde pública e meio ambiente. ambiente escolar; onde o aumento crescente dos ruídos decorrentes da superlotação das salas de aula, conversas paralelas entre alunos, barulho nos corredores e pátio, combinados com o uso de dispositivos musicais individuais tem sido motivo de preocupação por parte dos educadores e profissionais da saúde. O trânsito, mais especificamente o tráfego de veículos, representa uma importante fonte de ruído. Estudos citam o ruído urbano como a principal fonte de poluição sonora. Os resultados obtidos evidenciam que a poluição sonora é considerada, atualmente, a terceira maior causa de poluição na modernidade. Observamos que é nociva à saúde humana, tendo em vista aparecimentos de várias patologias e incômodos. “ “Dentre as consequências para a saúde, destacam-se cefaleias, irritabilidade, instabilidade emocional, ansiedade, nervosismo, perda de apetite, insônia, fadiga e redução de produtividade . Contudo, muitos sinais passam despercebidos devido a tolerância e aparente adaptação e são de difícil reversão.Se o ruído é excessivo o corpo ativa o sistema nervoso que se prepara para enfrentar esse inimigo invisível . O cérebro acelera-se e os músculos contraem-se sem motivo fazendo surgir sintomas secundários como aumento dos níveis pressóricos, elevação da glicemia , ocorrência de distúrbios gastrointestinais, e neoplasias . “ https://periodicos.ufms.br/index.php/sameamb/article/view/8387
@@ -8,13 +8,13 @@
 
 “Além de prejudicar a fauna e a flora, a poluição atmosférica é capaz de afetar a saúde das pessoas. Este estudo teve como objetivo realizar uma revisão sistemática dos estudos epidemiológicos desenvolvidos no estado de São Paulo que avaliaram os efeitos da poluição do ar na saúde da população. Todas as pesquisas encontradas sugerem que existe associação da poluição atmosférica com problemas na saúde das populações estudadas. Dentre os principais trabalhos desenvolvidos, há uma diversidade de doenças estudadas, demonstrando que o efeito da poluição do ar não afeta apenas o sistema respiratório, mas pode ser causador de risco para outros problemas como o baixo peso ao nascer, incidência e mortalidade por câncer, partos prematuros e anemia falciforme.”https://www.scielo.br/j/ea/a/3bgQL4DTXtpQFnr7nYRQMJz/
 
-2. A razão ou justificativa para esta demanda:  Verificar se o ambiente é saudável a todas as pessoas que o frequentam.
+## 2. A razão ou justificativa para esta demanda:  Verificar se o ambiente é saudável a todas as pessoas que o frequentam.
 
-3. A descrição sucinta do produto de software que será produzido: Monitoramento da poluição de determinadas áreas e representação gráfica dos dados. (representação conjunta dos dados)
+## 3. A descrição sucinta do produto de software que será produzido: Monitoramento da poluição de determinadas áreas e representação gráfica dos dados. (representação conjunta dos dados)
 
-4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto: Cliente: Governo ; Usuário: Cidadãos .
+## 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto: Cliente: Governo ; Usuário: Cidadãos .
 
-5. Identifique os principais critérios de qualidade para o produto: Veracidade dos dados em tempo real; representação visual fiel aos dados; acessibilidade.
+## 5. Identifique os principais critérios de qualidade para o produto: Veracidade dos dados em tempo real; representação visual fiel aos dados; acessibilidade.
 
-6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento):  Falha na comunicação entre o hardware e o software; falta de verba para instalação de medidores em diversas áreas; exibição de informações errôneas ou desatualizadas.
+## 6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento):  Falha na comunicação entre o hardware e o software; falta de verba para instalação de medidores em diversas áreas; exibição de informações errôneas ou desatualizadas.
 
