@@ -1,5 +1,5 @@
 #  Demanda de desenvolvimento de software:
-## A demanda escolhida para o desenvolvimento de software está relacionada à poluição encontrada no meio urbano. A poluição do ar e a poluição sonora, que afetam em nosso dia dia e podem até acarretar problemas para a saúde.
+### A demanda escolhida para o desenvolvimento de software está relacionada à poluição encontrada no meio urbano. A poluição do ar e a poluição sonora, que afetam em nosso dia dia e podem até acarretar problemas para a saúde.
 
 ## O problema 
 Por sua vez, a poluição sonora é um conjunto de sons procedentes de uma ou mais fontes sonoras, que se manifestam ao mesmo tempo em um ambiente, seja por transmissão aérea ou por vibrações dos elementos. “O trânsito, mais especificamente o tráfego de veículos, representa uma importante fonte de ruído. Estudos citam o ruído urbano como a principal fonte de poluição sonora. Os resultados obtidos evidenciam que a poluição sonora é considerada, atualmente, a terceira maior causa de poluição na modernidade.” Diz Gabrielly Lima Ladeia da UNIVERSIDADE ESTADUAL DO MARANHÃO (https://periodicos.ufms.br/index.php/sameamb/article/view/8387). A Organização Mundial de Saúde (OMS) considera intensidades sonoras abaixo de 50 dB como o ideal para a manutenção da saúde humana . Porém em  vários índices variam de 20 a 48% acima do ideal.
